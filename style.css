@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #0b0f19;
+    font-family: sans-serif;
+}
+
+.navegacion{
+    display: flex;
+    background: #070a10;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    padding: 15px 5%;
+    gap: 15px;
+}
+
+.navegacion h1 {
+    font-size: 1.1rem;
+    letter-spacing: 1.5px;
+    margin: 0;
+}
+
+.navegacion img {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+
+li {
+    color: #E2E8F0;
+}
+
+h2{
+color: #E5A93C;
+}
+
+h3{
+color: #E5A93C;
+}
+
+p{
+    color: #E2E8F0;
+}
+
+article{
+    background-color: #161F30;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    color: #E2E8F0;
+}
+
+article img{
+    width: 100%;
+    height: 250px;
+}
+
+img{
+    border-radius:1rem;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+input{
+    background: #0b0f19;
+    color: #E2E8F0;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+
+select{
+    background: #0b0f19;
+    color: #E2E8F0;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+textarea{
+    background: #0b0f19;
+    color: #E2E8F0;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+button{
+    background: #00BFFF;
+    color: #E2E8F0;
+    padding: 1%;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+label{
+    display: block;
+}
+
+#registro_opinion {
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+#registro_opinion form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#registro_opinion input,
+#registro_opinion select,
+#registro_opinion textarea {
+    width: 100%;
+}
+
+main section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+article {
+    width: 100%;
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+article img {
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+}
+
+img:hover {
+    box-shadow: 0 0.2rem 0.4rem rgba(235, 228, 228, 0.7);
+}
+
+/* responsive */
+
+@media (max-width: 768px) {
+    .navegacion {
+        flex-direction: column;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .navegacion h1 {
+        font-size: 1rem;
+    }
+
+    article {
+        width: 95%;
+        padding: 15px;
+    }
+
+    article img {
+        height: 200px;
+    }
+
+    #registro_opinion {
+        width: 95%;
+        padding: 15px;
+    }
+}
